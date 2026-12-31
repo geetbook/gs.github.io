@@ -24,8 +24,7 @@ store.ubi.com:443
 www.sage.com:443
 www.carousell.sg:443
 login.rockwellautomation.com:443
-saas.sin.fan:443
-www.zendesk.com:443
+ww.zendesk.com:443
 wppaunz.com:443
 www.dbs.com.sg:443
 staticdelivery.nexusmods.com:443
