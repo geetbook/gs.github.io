@@ -8,8 +8,32 @@ cf.877774.xyz:443#大佬维护 | QMS
 cf.090227.xyz:443#大佬维护 | CMLiu
 cf.3666888.xyz:443#大佬维护 | HuTao
 cf.tencentapp.cn:443#大佬维护 | KTFF
-jp.cf.3666888.xyz#三网优化
-www.wto.org#世贸组织
+jp.cf.3666888.xyz#三网优
 yg6.ygkkk.dpdns.org#大佬维护 | YGKKK
-www.blibli.com#印尼 Blibli 
-
+jobsdb.com:443
+www.sloomb.com:443
+www.jp.pima.gov:443
+www.leics.police.uk:443
+openai.com:443
+linear.app:443
+kickstarter.com:443
+funko.com:443
+m.iyf.tv:443
+53.fs1.hubspotusercontent-na1.net:443
+store.ubi.com:443
+www.sage.com:443
+www.carousell.sg:443
+login.rockwellautomation.com:443
+saas.sin.fan:443
+www.zendesk.com:443
+wppaunz.com:443
+www.dbs.com.sg:443
+staticdelivery.nexusmods.com:443
+www.mastervolt.com:443
+versantstore.pearson.com:443
+www.blibli.com:443
+www.akasantech.com:443
+www.bis.gov:443
+egov.uscis.gov:443
+spring.io:443
+www.crazygames.fr:443
